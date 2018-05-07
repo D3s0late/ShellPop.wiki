@@ -2,6 +2,7 @@
 ## Supported Commands
 
 ### Installation 
+`git clone https://github.com/0x00-0x00/ShellPop.git`
 
 ### Help
 list all the options for shellpop.
