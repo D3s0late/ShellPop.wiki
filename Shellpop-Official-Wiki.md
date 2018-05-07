@@ -29,24 +29,24 @@ list all the options for shellpop and usage;
 `  --number NUMBER       Shell code index number`
 `  --shell SHELL         Terminal shell to be used when decoding some encoding`
                         `scheme.`
-  `--handler             Use handler, if possible.`
+`  --handler             Use handler, if possible.`
 
 `Shell Types:`
-  `--reverse             Victim communicates back to the attacking machine.`
-  `--bind                Open up a listener on the victim machine.`
+`  --reverse             Victim communicates back to the attacking machine.`
+`  --bind                Open up a listener on the victim machine.`
 
 `Encoders Options:`
-  `--xor                 Enable XOR obfuscation`
-  `--base64              Encode command in base64.`
-  `--urlencode           Encode the command in URL encoding.`
+`  --xor                 Enable XOR obfuscation`
+`  --base64              Encode command in base64.`
+`  --urlencode           Encode the command in URL encoding.`
 
 `Staging Options:`
-  `--stager STAGER       Use staging for shells`
-  `--http-port HTTP_PORT`
+`  --stager STAGER       Use staging for shells`
+`  --http-port HTTP_PORT`
                         `HTTP staging port to be used`
 
 `Miscellaneous:`
-  `--clip                Copy payload to your clipboard automatically.`
+`  --clip                Copy payload to your clipboard automatically.`
 
 `Pop shells like a master. For more help`
 `visit:https://github.com/0x00-0x00/ShellPop`
