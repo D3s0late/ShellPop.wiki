@@ -3,9 +3,12 @@
 
 ### Installation 
 `git clone https://github.com/0x00-0x00/ShellPop.git`
-* If you have any missing dependencies, you can run the this command.
+* If you have any missing dependencies, you can run the this command;
 
 `pip install -r requirements.txt`
-* To install on system, run the setup.py script with the argument
+* To install on system, run the setup.py script with the argument "install";
+
+`python setup.py install`
+
 ### Help
 list all the options for shellpop.
