@@ -19,7 +19,7 @@ list all the options for shellpop and usage;
 `usage: shellpop [-h] [-l] [-H HOST] [-P PORT] [--number NUMBER]
                 [--shell SHELL] [--reverse] [--bind] [--xor] [--base64]
                 [--urlencode] [--handler] [--stager STAGER]
-                [--http-port HTTP_PORT] [--clip]
+                [--http-port HTTP_PORT] [--clip]`
 
 Options:
   -h, --help            show this help message and exit
