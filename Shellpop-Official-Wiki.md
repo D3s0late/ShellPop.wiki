@@ -21,7 +21,7 @@ list all the options for shellpop and usage;
                 [--urlencode] [--handler] [--stager STAGER]
                 [--http-port HTTP_PORT] [--clip]`
 
-Options:
+`Options:
   -h, --help            show this help message and exit
   -l, --list            List of available shells
   -H HOST, --host HOST  IP to be used in connectback (reverse) shells.
@@ -29,7 +29,7 @@ Options:
   --number NUMBER       Shell code index number
   --shell SHELL         Terminal shell to be used when decoding some encoding
                         scheme.
-  --handler             Use handler, if possible.
+  --handler             Use handler, if possible.`
 
 Shell Types:
   --reverse             Victim communicates back to the attacking machine.
