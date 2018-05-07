@@ -2,7 +2,7 @@
 ## Supported Commands
 
 ### Help
-list all the options of shellpop
+list all the options for shellpop
 
 `root@kali:~/Downloads/ShellPop# shellpop --help`
 
