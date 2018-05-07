@@ -2,7 +2,7 @@
 ## Installation & Supported Commands
 
 ### Installation 
-`git clone https://github.com/0x00-0x00/ShellPop.git`
+**`git clone https://github.com/0x00-0x00/ShellPop.git`**
 * If you have any missing dependencies, you can run the this command;
 
 **`pip install -r requirements.txt`**
