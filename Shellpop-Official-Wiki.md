@@ -11,4 +11,5 @@
 `python setup.py install`
 
 ### Help
-list all the options for shellpop.
+list all the options for shellpop and usage;
+`shellpop --help` 
