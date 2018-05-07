@@ -13,4 +13,11 @@
 ### Help
 list all the options for shellpop and usage;
 
-`shellpop --help` 
+`shellpop --help`
+
+### List
+List all available payloads that shellpop supports;
+
+`shellpop --list`
+
+ 
