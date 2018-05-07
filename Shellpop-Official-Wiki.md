@@ -19,12 +19,12 @@ list all payloads that shellpop can generate.
 
 `[+] Bind shells:`
 
-  `1. Python TCP +pty`
-  `2. Python UDP`
-  `3. Perl TCP`
-  `4. Perl UDP`
-  `5. PHP TCP`
-  `6. PHP UDP`
+`1. Python TCP +pty`
+`2. Python UDP`
+`3. Perl TCP`
+`4. Perl UDP`
+`5. PHP TCP`
+`6. PHP UDP`
   `7. Ruby TCP`
   `8. Ruby UDP`
   `9. Netcat (OpenBSD) TCP`
