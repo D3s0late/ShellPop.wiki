@@ -54,6 +54,53 @@ visit:https://github.com/0x00-0x00/ShellPop
 List all available payloads that shellpop supports;
 
 **`shellpop --list`**
+<pre><font color="#FCE94F">shellpop</font> v0.35
+<font color="#FCE94F">Contributors</font>: @zc00l,@touhidshaikh,@lowfuel
+
+[<font color="#729FCF">+</font>] <b>Bind shells</b>:
+
+  1. Python <font color="#FCE94F">TCP</font> +pty
+  2. Python <font color="#729FCF">UDP</font>
+  3. Perl <font color="#FCE94F">TCP</font>
+  4. Perl <font color="#729FCF">UDP</font>
+  5. PHP <font color="#FCE94F">TCP</font>
+  6. PHP <font color="#729FCF">UDP</font>
+  7. Ruby <font color="#FCE94F">TCP</font>
+  8. Ruby <font color="#729FCF">UDP</font>
+  9. Netcat (OpenBSD) <font color="#FCE94F">TCP</font>
+ 10. Netcat+coproc (OpenBSD) <font color="#729FCF">UDP</font>
+ 11. Netcat (Traditional) <font color="#FCE94F">TCP</font>
+ 12. AWK <font color="#FCE94F">TCP</font>
+ 13. socat <font color="#729FCF">UDP</font>
+ 14. Windows Powershell <font color="#FCE94F">TCP</font>
+
+
+[<font color="#729FCF">+</font>] <b>Reverse shells</b>:
+
+  1. Python <font color="#FCE94F">TCP</font> +pty
+  2. Python <font color="#729FCF">UDP</font>
+  3. PHP <font color="#FCE94F">TCP</font>
+  4. Ruby <font color="#FCE94F">TCP</font>
+  5. Perl <font color="#FCE94F">TCP</font> 01
+  6. Perl <font color="#FCE94F">TCP</font> 02
+  7. Perl <font color="#729FCF">UDP</font> [nc -lkvup PORT]
+  8. Bash <font color="#FCE94F">TCP</font>
+  9. Windows Powershell <font color="#FCE94F">TCP</font>
+ 10. TCLsh <font color="#FCE94F">TCP</font>
+ 11. Ncat <font color="#FCE94F">TCP</font>
+ 12. Netcat (Traditional) <font color="#729FCF">UDP</font>
+ 13. Netcat (Traditional) <font color="#FCE94F">TCP</font>
+ 14. Netcat (OpenBSD) mkfifo <font color="#FCE94F">TCP</font>
+ 15. Netcat (OpenBSD) mknod <font color="#FCE94F">TCP</font>
+ 16. Telnet mkfifo <font color="#FCE94F">TCP</font>
+ 17. Telnet mknod <font color="#FCE94F">TCP</font>
+ 18. socat <font color="#FCE94F">TCP</font>
+ 19. awk <font color="#FCE94F">TCP</font>
+ 20. awk <font color="#729FCF">UDP</font>
+ 21. Windows Ncat <font color="#FCE94F">TCP</font> - x64
+ 22. Windows Powershell Shellcode-Injection a.k.a BloodSeeker <font color="#FCE94F">TCP</font> - x64
+</pre>
+
 
 
 
