@@ -61,7 +61,9 @@ List all available payloads that shellpop supports;
 
 ***
 shellpop v0.35
+
 Contributors: @zc00l,@touhidshaikh,@lowfuel
+
 [+] Bind shells:
 
   1. Python TCP +pty    
