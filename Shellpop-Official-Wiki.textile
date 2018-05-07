@@ -16,12 +16,12 @@ list all the options for shellpop and usage;
 `shellpop --help`
 
 ***
-`usage: shellpop [-h] [-l] [-H HOST] [-P PORT] [--number NUMBER]
+usage: shellpop [-h] [-l] [-H HOST] [-P PORT] [--number NUMBER]
                 [--shell SHELL] [--reverse] [--bind] [--xor] [--base64]
                 [--urlencode] [--handler] [--stager STAGER]
-                [--http-port HTTP_PORT] [--clip]`
+                [--http-port HTTP_PORT] [--clip]
 
-`Options:
+Options:
   -h, --help            show this help message and exit
   -l, --list            List of available shells
   -H HOST, --host HOST  IP to be used in connectback (reverse) shells.
@@ -29,7 +29,7 @@ list all the options for shellpop and usage;
   --number NUMBER       Shell code index number
   --shell SHELL         Terminal shell to be used when decoding some encoding
                         scheme.
-  --handler             Use handler, if possible.`
+  --handler             Use handler, if possible.
 
 Shell Types:
   --reverse             Victim communicates back to the attacking machine.
@@ -49,7 +49,7 @@ Miscellaneous:
   --clip                Copy payload to your clipboard automatically.
 
 Pop shells like a master. For more help
-visit:https://github.com/0x00-0x00/ShellPop`
+visit:https://github.com/0x00-0x00/ShellPop
 
 ### List
 List all available payloads that shellpop supports;
